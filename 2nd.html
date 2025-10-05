@@ -1,0 +1,335 @@
+<!--
+  Pixel-perfect HTML/CSS Conversion (Mobile-first)
+  Matches Figma layout and design exactly.
+  Fully responsive: mobile → tablet → desktop.
+  Uses provided image assets.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume Landing Page</title>
+
+    <!-- Google Font (Poppins as per design) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #ffffff;
+        color: #000;
+        line-height: 1.6;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      button {
+        border: none;
+        outline: none;
+        cursor: pointer;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 480px;
+        margin: 0 auto;
+        background: #fff;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px;
+      }
+
+      .logo-section {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .logo-icon {
+        width: 32px;
+        height: 32px;
+        background: url('logo.png') center/cover no-repeat;
+        border-radius: 50%;
+      }
+
+      .logo-text {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .company-name {
+        font-weight: 700;
+        font-size: 14px;
+      }
+
+      .tagline {
+        font-size: 12px;
+        color: #777;
+      }
+
+      .menu {
+        width: 20px;
+        height: 14px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .menu span {
+        display: block;
+        width: 100%;
+        height: 2px;
+        background-color: #111;
+        border-radius: 2px;
+      }
+
+      .hero {
+        text-align: center;
+        background-color: #ffeef2;
+        padding: 24px 16px 40px;
+      }
+
+      .hero h1 {
+        font-size: 24px;
+        line-height: 1.3;
+        font-weight: 700;
+        margin-bottom: 16px;
+      }
+
+      .hero h1 span {
+        color: #ff2b55;
+      }
+
+      .hero p {
+        font-size: 14px;
+        color: #555;
+        margin-bottom: 24px;
+      }
+
+      .buttons {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+
+      .btn {
+        padding: 10px 18px;
+        border-radius: 24px;
+        font-size: 14px;
+        font-weight: 600;
+        border: 1px solid #ff2b55;
+      }
+
+      .btn-outline {
+        background: #fff;
+        color: #ff2b55;
+      }
+
+      .btn-fill {
+        background: #ff2b55;
+        color: #fff;
+        box-shadow: 0 4px 10px rgba(255, 43, 85, 0.2);
+      }
+
+      .hero img.main-img {
+        border-radius: 16px;
+        margin: 0 auto;
+        margin-bottom: 8px;
+      }
+
+      .stats {
+        display: flex;
+        justify-content: space-between;
+        padding: 0 24px;
+        font-size: 12px;
+        color: #444;
+      }
+
+      .rating {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .rating span {
+        font-weight: 600;
+        color: #111;
+      }
+
+      .count {
+        font-weight: 600;
+      }
+
+      .features {
+        padding: 24px 16px;
+        text-align: center;
+      }
+
+      .features h2 {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 12px;
+      }
+
+      .features h2 span {
+        color: #ff2b55;
+      }
+
+      .card {
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        padding: 20px;
+        margin-bottom: 16px;
+        text-align: center;
+      }
+
+      .card img {
+        width: 80px;
+        margin: 0 auto 12px;
+      }
+
+      .card h3 {
+        font-size: 16px;
+        font-weight: 600;
+        margin-bottom: 8px;
+      }
+
+      .card p {
+        font-size: 13px;
+        color: #555;
+      }
+
+      @media (min-width: 768px) {
+        .container {
+          max-width: 600px;
+        }
+
+        .hero h1 {
+          font-size: 32px;
+        }
+
+        .hero p {
+          font-size: 16px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .container {
+          max-width: 800px;
+        }
+
+        .features {
+          display: grid;
+          grid-template-columns: repeat(2, 1fr);
+          gap: 24px;
+          text-align: left;
+        }
+
+        .card {
+          margin: 0;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <header>
+        <div class="logo-section">
+          <div class="logo-icon"></div>
+          <div class="logo-text">
+             <img src="c:\Users\pujit\OneDrive\Pictures\Screenshots\Screenshot 2025-10-05 125733.png" alt="business tagline"width="38" height="35"/>
+            <span class="company-name">COMPANY</span>
+            <span class="tagline">business tagline</span>
+          </div>
+        </div>
+        <div class="menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </header>
+
+      <section class="hero">
+        <h1>Your Resume <span>Deserves A Yes</span> Let’s Make It Happen</h1>
+        <p>
+          If your resume isn’t getting responses, it’s time for an upgrade.
+          Get an ATS-optimized resume crafted by HR experts to help you land
+          more interviews.
+        </p>
+        <div class="buttons">
+          <button class="btn btn-outline">RESUME PACKAGES</button>
+          <button class="btn btn-fill">CONTACT US</button>
+        </div>
+        <img class="main-img" src="c:\Users\pujit\OneDrive\Pictures\Screenshots\Screenshot 2025-10-04 181344.png" alt="Resume Preview" width="330" height="366" />
+        <div class="stats">
+          <div class="rating"><span>4.9★★★★★</span> Instructor Rating</div>
+          <div class="count">260+ Online Resumes Created</div>
+        </div>
+      </section>
+
+      <section class="features">
+        <h2>
+          You’re Not Just <span>Another Applicant</span> And Your Resume
+          Shouldn’t Look Like One
+        </h2>
+
+        <div class="card">
+          <img src="c:\Users\pujit\OneDrive\Pictures\Screenshots\Screenshot 2025-10-04 181413.png" alt="Resume Icon" width="300" Height="200"/>
+          <h3>A Resume Format That Gets You Interviews</h3>
+          <p>
+            Get a professionally written, keyword-optimized resume that lands in
+            recruiter inboxes.
+          </p>
+        </div>
+
+        <div class="card">
+          <img src="c:\Users\pujit\OneDrive\Pictures\Screenshots\Screenshot 2025-10-04 181418.png" alt="Cover Letter Icon" width="300" Height="200" />
+          <h3>A Cover Letter Style That Stands Out Strong</h3>
+          <p>
+            Stand out with a cover letter that speaks directly to the role and
+            reflects your strengths.
+          </p>
+        </div>
+
+        <div class="card">
+          <img src="c:\Users\pujit\OneDrive\Pictures\Screenshots\Screenshot 2025-10-04 181424.png" alt="LinkedIn Icon"width="300" Height="200" />
+          <h3>A LinkedIn Profile That Works For You</h3>
+          <p>
+            Attract the right eyes, start conversations, and show up in recruiter
+            searches.
+          </p>
+        </div>
+
+        <div class="card">c="interview-icon.png
+          <img src="c:\Users\pujit\OneDrive\Pictures\Screenshots\Screenshot 2025-10-04 181431.png" alt="Interview Icon" width="300" Height="200"/>
+          <h3>An Interview Strategy That Builds Confidence</h3>
+          <p>
+            Interview preparation with real HR professionals so you speak clearly
+            and confidently.
+          </p>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

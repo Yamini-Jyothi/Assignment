@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume Service — Pixel-Perfect Landing</title>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg-pink: #FDE8EB;
+      --accent: #FF2E63;
+      --muted: #6b6b6b;
+      --card-bg: #ffffff;
+      --radius: 14px;
+      --container-max: 1200px;
+      --page-padding: 24px;
+      --h1-size: 56px;
+      --h1-line: 64px;
+      --subhead-size: 40px;
+      --lead-size: 16px;
+      --nav-size: 15px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Inter', system-ui;
+      color:#111;
+      background:#fff;
+      font-size:16px;
+    }
+
+    .container{width:100%;max-width:var(--container-max);margin:0 auto;padding:0 var(--page-padding)}
+
+    header{padding:22px 0;}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;}
+    .logo{display:flex;align-items:center;gap:12px;}
+    .logo .mark{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#ff7b9d);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:18px}
+    .nav-links{display:flex;gap:28px;align-items:center;margin-left:24px;font-size:var(--nav-size)}
+    .cta{background:var(--accent);color:#fff;padding:10px 18px;border-radius:28px;box-shadow:0 6px 18px rgba(255,46,99,0.18);font-weight:700}
+
+    .hero{background:var(--bg-pink);padding:56px 0 80px;}
+    .hero-grid{display:grid;grid-template-columns: 1fr 420px;align-items:center;gap:40px;}
+    .hero-left{padding-right:20px;}
+
+    h1.title{margin:0 0 18px 0;font-weight:800;font-size:var(--h1-size);line-height:var(--h1-line);letter-spacing:-0.5px;}
+    .title .accent{color:var(--accent);position:relative;font-size:var(--subhead-size);font-weight:800;}
+    .title .accent::after{content:'';position:absolute;left:0;right:0;bottom:-6px;height:12px;background:linear-gradient(90deg, rgba(255,46,99,0.12), rgba(255,46,99,0.22));border-radius:8px;transform:skewX(-6deg);z-index:-1;}
+
+    .lead{margin-top:8px;color:var(--muted);font-size:var(--lead-size);line-height:24px;max-width:520px}
+    .hero-actions{display:flex;gap:16px;margin-top:28px}
+    .btn{padding:12px 22px;border-radius:28px;border:1px solid rgba(255,46,99,0.12);background:#fff;font-weight:700}
+    .btn.primary{background:var(--accent);color:#fff;border:none}
+
+    .hero-right{position:relative;display:flex;justify-content:center}
+    .hero-image{width:420px;height:auto;}
+    .hero-image img{display:block}
+
+    .badge{position:absolute;left:40%;top:48%;transform:translate(-40%,-50%);background:#fff;padding:14px 18px;border-radius:12px;box-shadow:0 8px 30px rgba(22,22,22,0.06);display:flex;align-items:center;gap:12px}
+    .badge .score{font-weight:800;font-size:34px;color:#05b386}
+    .badge .meta{font-size:13px;color:#222}
+
+    .stat{position:absolute;right:8%;bottom:8%;background:#fff;padding:12px 16px;border-radius:12px;box-shadow:0 8px 30px rgba(22,22,22,0.06);display:flex;align-items:center;gap:12px}
+    .stat .num{font-weight:800;font-size:20px}
+    .stat .label{font-size:12px;color:var(--muted)}
+
+    .what{margin-top:56px;padding:64px 0 96px;background:#fff;}
+    .what .lead-tag{display:inline-block;background:#fdeff1;padding:8px 12px;border-radius:12px;font-weight:600;margin-bottom:22px}
+    .what h2{font-size:28px;margin:0 0 28px}
+
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:20px}
+    .card{background:var(--card-bg);padding:20px;border-radius:18px;box-shadow:0 10px 30px rgba(18,18,18,0.06);min-height:210px;display:flex;flex-direction:column;gap:12px;align-items:flex-start;text-align:left}
+    .card img{display:block}
+    .card h3{margin:0;font-size:18px}
+    .card p{margin:0;color:var(--muted);font-size:14px;line-height:20px}
+
+    .spacer{height:80px}
+
+    @media (max-width:900px){
+      .hero{padding:40px 0 60px}
+      .hero-grid{grid-template-columns:1fr;gap:28px}
+      .hero-right{order:2}
+      .hero-left{order:1}
+      h1.title{font-size:44px;line-height:48px}
+      .title .accent{font-size:36px}
+    }
+
+    @media (max-width:600px){
+      h1.title{font-size:34px;line-height:40px}
+      .title .accent{font-size:26px}
+      .hero-image{width:280px}
+      .cards{grid-template-columns:1fr;}
+      .what{padding:36px 0}
+      .badge{left:50%;top:44%}
+      .stat{right:5%;bottom:4%}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <div style="display:flex;align-items:center">
+        <div class="logo">
+          <div class="mark">C</div>
+          <div style="line-height:1">
+            <img src="c:\Users\pujit\OneDrive\Pictures\Screenshots\Screenshot 2025-10-05 125733.png" alt="business tagline"width="38" height="35"/>
+
+            <div style="font-weight:700">COMPANY</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px">business tagline</div>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="#">Home</a>
+          <a href="#">About Us</a>
+          <a href="#">Our Services</a>
+          <a href="#">Pricing</a>
+          <a href="#">FAQ</a>
+        </nav>
+      </div>
+      <div>
+        <a class="cta" href="#">Get A Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <h1 class="title"> <span>Your Resume</span><br>
+          <span class="accent">Deserves A Yes</span><br>
+          <span>Let's Make It Happen</span>
+        </h1>
+
+        <p class="lead">If your resume isn't getting responses, it's time for an upgrade. Get an ATS-optimized resume crafted by HR experts to help you land more interviews. Our resumes are designed to get your foot in the door and place your name at the top of the shortlist.</p>
+
+        <div class="hero-actions">
+          <button class="btn">RESUME PACKAGES</button>
+          <button class="btn primary">CONTACT US</button>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-image">
+          <img src="c:\Users\pujit\OneDrive\Pictures\Screenshots\Screenshot 2025-10-04 181344.png" 
+               alt="Student with books" width="634" height="727">
+        </div>
+
+        <div class="badge">
+          <div class="score">4.9</div>
+          <div class="meta">★★★★★<br><strong>Instructor Rating</strong></div>
+        </div>
+
+        <div class="stat">
+          <img src="c:\Users\pujit\OneDrive\Pictures\Screenshots\Screenshot 2025-10-04 190327.png" alt="Graduation" width="80" height="80">
+          <div>
+            <div class="num">260+</div>
+            <div class="label">Online Resume<br>Created</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="what container">
+    <div class="lead-tag">                          What You Get             </div>
+    <h2>You're Not Just <span style="color:var(--accent)">Another Applicant</span> And Your Resume Shouldn't Look Like One</h2>
+
+    <div class="cards">
+      <article class="card">
+        <img src="c:\Users\pujit\OneDrive\Pictures\Screenshots\Screenshot 2025-10-04 181413.png" 
+             alt="Resume Icon" width="300" height="200">
+        <h3>A Resume Format That Gets You Interviews</h3>
+        <p>Get a professionally written, keyword-optimized resume that lands in recruiter inboxes.</p>
+      </article>
+
+      <article class="card">
+        <img src="c:\Users\pujit\OneDrive\Pictures\Screenshots\Screenshot 2025-10-04 181418.png" 
+             alt="Cover Letter Icon" width="259" height="278">
+        <h3>A Cover Letter Style That Stands Out Strong</h3>
+        <p>Stand out with a cover letter that speaks directly to the role and reflects your strengths.</p>
+      </article>
+
+      <article class="card">
+        <img src="c:\Users\pujit\OneDrive\Pictures\Screenshots\Screenshot 2025-10-04 181424.png" 
+             alt="LinkedIn Icon" width="259" height="278">
+        <h3>A LinkedIn Profile That Works For You</h3>
+        <p>Attract the right eyes, start conversations, and show up in recruiter searches.</p>
+      </article>
+
+      <article class="card">
+        <img src="c:\Users\pujit\OneDrive\Pictures\Screenshots\Screenshot 2025-10-04 181431.png" 
+             alt="Interview Icon" width="259" height="278">
+        <h3>An Interview Strategy That Builds Confidence</h3>
+        <p>Interview preparation with real HR professionals so you speak clearly confidently.</p>
+      </article>
+    </div>
+  </section>
+
+  <div class="spacer"></div>
+</body>
+</html>
